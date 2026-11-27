@@ -1,0 +1,141 @@
+caregiver_id,name,agency_id,status,gender,languages,skills,certifications,home_lat,home_lon,has_car,max_weekly_hours,overtime_ok,availability_notes
+C0001,Grace Martinez,A01,active,F,Spanish,pca; H.H.A.,Hoyer lift (exp 2026-12-19),40.04866,-75.12962,N,20,N,
+C0002,Fatima Martinez,A03,active,F,Spanish,"pca, Home health aide",,39.90857,-75.39189,N,40,N,
+C0003,Marisol Moore,A01,active,M,Spanish; English,pca; Home health aide,Hoyer lift (exp 2028-02-25),40.11689,-75.24847,N,30,N,
+C0004,Darnell Harris,A01,active,F,English,"PCA, Home health aide",Dementia care (exp 2027-12-20); Diabetic care (exp 2026-12-26),39.97696,-75.13981,Y,32,Y,
+C0005,Adebayo Kowalski,A01,active,F,English,pca; hha; CNA,Dementia care (exp 2027-07-12); Hoyer lift (exp 2026-12-09); Diabetic care (exp 2026-11-17),39.97943,-75.29543,Y,30,N,
+C0006,Nancy Smith,A01,active,F,English,Personal care aide/Home health aide,Dementia care (exp 07/24/2027),40.10451,-75.08431,N,40,Y,
+C0007,John Adeyemi,A02,active,F,English,Personal care aide,Hoyer lift (exp 2028-02-08),39.81552,-75.1229,Y,40,N,
+C0008,Keisha Torres,A03,active,F,Spanish,P.C.A./HHA,Hoyer lift (exp 07/03/2027); Diabetic care (exp 05/13/2027),40.1028,-75.03647,Y,40,N,
+C0009,Ivan Lopez,A02,active,M,English,"P.C.A., HHA",Hoyer lift (exp 2027-02-21); Diabetic care (exp 2026-12-11),39.95202,-75.19834,Y,40,Y,"No Mon. Hours 06:00 to 15:00, text me first"
+C0010,Jose Wright,A02,active,F,Spanish; English,P.C.A.,Hoyer lift (exp 2026-10-29),39.89695,-75.27915,Y,32,Y,
+C0011,Thomas Petrenko,A02,active,M,English; Yoruba,"PCA, H.H.A.",,39.92124,-74.93517,N,20,N,
+C0012,Luis Torres,A02,active,F,English,"Personal care aide, C.N.A.",Dementia care (exp 2026-10-07); Hoyer lift (exp 2027-10-24),39.9909,-75.38698,Y,32,Y,
+C0013,William Taylor,A02,active,F,Spanish; English,PCA; hha; CNA,Dementia care (exp 2027-04-15); Hoyer lift (exp 03/26/2027),40.13648,-75.24528,N,40,Y,
+C0014,Ebony Wright,A02,active,F,English,Personal care aide; HHA,Dementia care (exp 2026-12-08),39.95534,-75.04513,Y,40,N,
+C0015,Wei Gonzalez,A03,active,F,English,"P.C.A., Home health aide, CNA",Dementia care (exp 2027-05-24),39.94143,-74.90962,N,32,Y,"Available 08:00-16:00, not Mon, Fri"
+C0016,Jessica Kowalski,A01,active,F,Spanish,pca,Dementia care (exp 2027-11-29); Hoyer lift (exp 2027-01-22),39.84754,-75.22874,Y,25,N,
+C0017,Rosa Lewis,A01,active,F,English,PCA; HHA,Dementia care (exp 2027-01-21),40.05952,-75.29351,N,25,N,
+C0018,Keisha Wright,A01,active,F,Spanish; English,Personal care aide/Home health aide,Dementia care (exp 2026-12-03); Hoyer lift (exp 2027-07-19); Diabetic care (exp 08/26/2027),40.05004,-75.20692,Y,32,Y,"Available 11:30-14:45, not any day off"
+C0019,Fatima Harris,A03,active,F,Spanish; English,PCA; hha,Diabetic care (exp 2027-09-27),40.06456,-75.15181,Y,40,Y,"Available 06:00-22:00, not any day off"
+C0020,Wei Lopez,A01,active,F,English; Mandarin,pca; C.N.A.,Hoyer lift (exp 08/24/2027),39.87724,-75.32968,Y,32,Y,"Hours 08:00 to 16:00, text me first"
+C0021,Keisha Young,A02,active,F,English,P.C.A./hha,Dementia care (exp 2027-09-30),39.77797,-75.26673,Y,32,N,
+C0022,James Williams,A02,active,M,Spanish; English,P.C.A./H.H.A./cna,Hoyer lift (exp 2027-02-20); Diabetic care (exp 02/06/2028),39.92956,-75.33823,Y,40,N,"No Tue/Fri. Hours 06:00 to 22:00, text me first"
+C0023,Guadalupe Kim,A01,active,F,English,pca/H.H.A.,Hoyer lift (exp 12/23/2026),40.08978,-75.12251,Y,25,N,
+C0024,Fatima Williams,A01,active,F,English; Yoruba,Personal care aide/Home health aide,,39.98571,-75.09995,Y,40,N,
+C0025,William Miller,A01,active,F,Spanish; English,PCA/Home health aide,Dementia care (exp 12/03/2026),39.84427,-75.19998,Y,32,N,
+C0026,Guadalupe Anderson,A03,active,F,English,pca,,40.11218,-75.15841,Y,40,N,Can work 6am to 3pm. Off Thu and Fri and Sun
+C0027,Barbara Flores,A01,on leave,F,English,"pca, hha",Dementia care (exp 2028-01-29); Hoyer lift (exp 07/21/2027); Diabetic care (exp 01/20/2027),39.96449,-75.07078,Y,40,N,
+C0028,James Scott,A01,active,F,English,"P.C.A., HHA, CNA",,39.9985,-74.93975,Y,30,Y,
+C0029,Tanya Lopez,A03,active,F,Spanish; English,pca,Dementia care (exp 12/05/2026); Hoyer lift (exp 2027-04-29),39.82991,-75.34262,Y,32,N,
+C0030,Lucia Williams,A02,active,F,English,PCA,Dementia care (exp 2026-09-23),39.88104,-75.00494,Y,25,Y,"Available 06:00-15:00, not Sun"
+C0031,Tanya King,A01,active,F,English,Personal care aide,Dementia care (exp 07/11/2027),39.80157,-75.19511,Y,30,N,Can work 6am to 10pm. Off Fri and Sat
+C0032,Joseph Harris,A03,active,F,Spanish,pca; H.H.A.,Hoyer lift (exp 02/16/2027),40.02296,-75.34956,Y,20,N,
+C0033,Maria Thomas,A02,active,M,English,pca/HHA,,39.98493,-75.36354,Y,32,N,
+C0034,Sofia Ramirez,A01,active,M,English,"PCA, Home health aide",Diabetic care (exp 2027-11-16),39.8131,-75.34019,N,25,N,
+C0035,William Kim,A03,active,F,English,P.C.A.; Home health aide,Hoyer lift (exp 2027-12-13),39.75654,-75.21388,Y,40,Y,
+C0036,Ivan Torres,A02,active,M,English,Personal care aide,Dementia care (exp 09/22/2027),39.78837,-75.16575,Y,40,N,
+C0037,Sofia White,A03,active,F,English,pca; Home health aide,Diabetic care (exp 2027-09-15),39.9288,-75.01946,Y,30,N,
+C0038,Ana Ramirez,A01,active,F,English,PCA; Home health aide,Dementia care (exp 2027-01-27); Hoyer lift (exp 2028-03-06),39.91472,-75.26851,Y,20,N,
+C0039,Aisha Miller,A03,active,M,English,Personal care aide; HHA,Dementia care (exp 2027-11-17),39.99528,-75.00215,N,40,Y,Can work 6am to 3pm. Off never
+C0040,John Moore,A03,active,F,Spanish; English,PCA,Hoyer lift (exp 2027-06-04),40.11879,-75.03438,Y,40,Y,
+C0041,Priya Anderson,A03,active,F,English; Yoruba,Personal care aide,Dementia care (exp 2027-11-20),39.91895,-74.97276,N,40,N,
+C0042,Patricia Kowalski,A03,active,F,English,pca,,39.85951,-74.93482,N,40,Y,
+C0043,Juan Jones,A01,active,F,English,PCA; H.H.A.; C.N.A.,,39.84968,-74.9875,Y,32,N,
+C0044,Richard Gonzalez,A03,active,F,English,PCA,,40.10872,-75.04407,Y,40,Y,"Available 06:00-15:00, not any day off"
+C0045,Ivan Kim,A02,active,F,English,PCA,Diabetic care (exp 06/27/2027),39.80515,-75.2411,Y,25,N,Can work 3pm to 7pm. Off never
+C0046,Juan Wright,A01,active,F,Spanish; English,P.C.A.; CNA,,39.81476,-75.07698,Y,40,Y,Can work 6am to 3pm. Off Fri
+C0047,Darnell Clark,A01,active,M,Spanish,"PCA, H.H.A.",Dementia care (exp 10/03/2026); Hoyer lift (exp 2028-03-07),39.83448,-75.31662,Y,20,N,
+C0048,Joseph Okafor,A02,active,F,Spanish; English,pca,Dementia care (exp 2028-03-14); Diabetic care (exp 01/01/2028),40.03952,-74.93114,Y,32,N,
+C0049,Robert Lopez,A01,active,F,Spanish; English,P.C.A.,,39.8412,-74.97224,Y,40,N,
+C0050,Wei Jones,A01,active,M,English,PCA; Home health aide,Dementia care (exp 2026-10-31),39.87314,-75.21124,Y,40,Y,
+C0051,Lucia Garcia,A03,active,F,English; Yoruba,PCA/Home health aide,Hoyer lift (exp 2028-03-15),39.87655,-75.11779,Y,20,Y,"Hours 08:00 to 19:15, text me first"
+C0052,Olena Garcia,A03,active,F,English,Personal care aide/CNA,Hoyer lift (exp 11/17/2027),40.02741,-75.1037,Y,25,N,
+C0053,Ana Flores,A01,active,F,English,pca,,39.80651,-75.01138,Y,25,N,
+C0054,Daniel Lewis,A03,active,F,English,Personal care aide/HHA,Dementia care (exp 2026-11-18); Hoyer lift (exp 07/08/2027),39.84349,-75.14945,Y,25,N,"Available 06:00-22:00, not any day off"
+C0055,Lucia Torres,A02,active,F,English,Personal care aide; Home health aide,Dementia care (exp 03/26/2027); Hoyer lift (exp 2027-04-23),39.96619,-75.01111,Y,30,N,Can work 7am to 7pm. Off never
+C0056,James Okafor,A03,active,F,Spanish; English,"P.C.A., H.H.A., C.N.A.",,40.05125,-75.11691,Y,40,N,
+C0057,Marisol Smith,A03,active,F,English,PCA; Home health aide,Hoyer lift (exp 01/23/2027),40.09041,-75.10254,Y,32,N,
+C0058,Jessica Anderson,A02,active,F,English,P.C.A.; hha,Dementia care (exp 2027-01-09); Hoyer lift (exp 2027-04-14),39.85392,-75.16554,N,30,N,
+C0059,Linda Okafor,A01,active,F,English,PCA; C.N.A.,Dementia care (exp 11/19/2027); Hoyer lift (exp 07/19/2027),39.80725,-75.14351,Y,40,Y,
+C0060,Patricia Clark,A02,active,F,Spanish; English,pca; HHA,Hoyer lift (exp 2028-01-25); Diabetic care (exp 07/20/2027),39.96884,-74.94326,N,40,N,
+C0061,Jennifer Smith,A02,active,F,English,PCA,Dementia care (exp 09/22/2027),39.9078,-75.29605,Y,25,N,
+C0062,Aisha Jones,A01,active,F,English,"PCA, H.H.A.",,39.91859,-75.13848,N,40,N,
+C0063,Nancy Walker,A03,active,F,English,"Personal care aide, H.H.A.",,39.87488,-74.961,Y,30,N,
+C0064,Jennifer Johnson,A01,active,F,English,"Personal care aide, H.H.A., cna",Dementia care (exp 11/15/2027); Hoyer lift (exp 2026-11-01),39.9592,-75.41188,Y,40,N,
+C0065,Maria Wilson,A03,active,F,English,"PCA, HHA, cna",,39.98562,-75.20942,Y,32,Y,"Hours 06:00 to 19:15, text me first"
+C0066,Guadalupe Hernandez,A01,inactive,F,English,P.C.A.; HHA,Hoyer lift (exp 2026-10-17),39.97596,-75.3006,Y,25,N,"No Thu/Sun. Hours 06:00 to 22:00, text me first"
+C0067,Juan Young,A03,active,F,Spanish,P.C.A.; hha,Dementia care (exp 10/02/2026),40.02265,-74.94769,Y,20,N,"Available 06:00-22:00, not Thu"
+C0068,Aisha Thomas,A01,on leave,F,English,pca; H.H.A.,Hoyer lift (exp 04/20/2027),39.99485,-75.19715,Y,40,N,Can work 6am to 10pm. Off Wed and Thu
+C0069,Sarah Nguyen,A01,active,F,English,Personal care aide; hha; C.N.A.,,39.93257,-74.90973,N,40,N,"Available 07:00-20:00, not any day off"
+C0070,Ngozi Torres,A02,active,F,Spanish; English,Personal care aide/H.H.A.,Dementia care (exp 07/04/2027),39.85856,-75.06498,Y,40,Y,"Hours 07:00 to 19:15, text me first"
+C0071,Wei Rivera,A03,active,F,Spanish; English,Personal care aide; HHA,Dementia care (exp 2027-06-01),39.97264,-74.96486,Y,25,Y,Can work 6am to 3pm. Off never
+C0072,Ana Adeyemi,A02,active,M,Spanish; English,Personal care aide; Home health aide,,40.13085,-75.07734,Y,20,N,
+C0073,Michael Flores,A01,active,F,Spanish; English,P.C.A./hha,,39.86806,-75.07215,N,40,Y,
+C0074,Yesenia Harris,A02,active,F,English,pca; hha,Hoyer lift (exp 12/18/2027),39.83183,-75.28005,Y,25,Y,
+C0075,Ebony Rivera,A02,active,F,English,Personal care aide; H.H.A.,Dementia care (exp 2027-12-23),40.08551,-75.34573,Y,25,N,
+C0076,Ngozi Williams,A01,active,F,English; Ukrainian,P.C.A.; CNA,,39.79094,-75.04528,N,32,N,
+C0077,Carlos Lopez,A01,active,F,Spanish; English,pca,,40.0454,-75.21897,N,40,N,Can work 7am to 4pm. Off never
+C0078,Carmen Gonzalez,A03,on leave,F,Spanish; English,PCA/Home health aide/C.N.A.,Diabetic care (exp 2027-05-07),39.86557,-74.93327,Y,40,N,
+C0079,Priya Thomas,A01,active,F,English,Personal care aide,Dementia care (exp 2027-03-14); Hoyer lift (exp 06/16/2027),40.04528,-75.05991,Y,40,N,
+C0080,Marisol Chen,A03,active,F,Spanish,pca,Dementia care (exp 2028-02-11); Hoyer lift (exp 2027-12-03); Diabetic care (exp 01/28/2028),39.80661,-75.16865,Y,32,N,
+C0081,Olena Lopez,A03,active,F,English,P.C.A.; Home health aide,Hoyer lift (exp 04/27/2027),40.02133,-74.9463,N,32,N,
+C0082,William Taylor,A01,active,F,Spanish; English,Personal care aide,Dementia care (exp 12/04/2026),39.92699,-75.2479,Y,25,N,
+C0083,Jose Jackson,A02,active,F,English,pca/HHA,Hoyer lift (exp 08/22/2027),40.03792,-75.08808,Y,30,N,"Available 07:00-19:15, not any day off"
+C0084,Nancy Johnson,A03,active,M,Spanish; English,P.C.A.,,40.0466,-75.29009,Y,40,N,Can work 8am to 7pm. Off never
+C0085,Susan Williams,A02,active,F,Spanish; English,Personal care aide,Hoyer lift (exp 2027-07-12),40.07942,-75.24744,Y,25,N,Can work 6am to 3pm. Off Fri
+C0086,Ivan Clark,A02,active,F,Spanish; English,pca/H.H.A./CNA,Dementia care (exp 05/09/2027); Hoyer lift (exp 12/26/2026),39.90087,-75.01831,Y,30,Y,"Available 07:00-20:00, not any day off"
+C0087,Wei Clark,A02,active,F,English,"pca, hha",,39.93598,-75.34837,Y,25,Y,
+C0088,Robert Anderson,A03,active,F,English,"Personal care aide, HHA",Diabetic care (exp 02/13/2028),40.00475,-74.93615,Y,32,N,
+C0089,Nancy Jackson,A03,active,F,Spanish; English,P.C.A./Home health aide,Hoyer lift (exp 2026-12-26),39.88556,-75.29922,Y,20,Y,
+C0090,Carmen Nguyen,A01,active,F,Spanish; English,"PCA, H.H.A.",,40.0284,-75.05037,Y,25,N,
+C0091,Linda Wilson,A03,active,M,English,PCA,Diabetic care (exp 10/07/2027),39.9379,-75.03457,N,20,Y,"Available 06:00-15:00, not Tue, Wed"
+C0092,Susan Gonzalez,A02,active,M,English,PCA; hha; CNA,,39.95065,-75.03056,Y,32,N,Can work 11am to 8pm. Off Sat
+C0093,Patricia Moore,A03,active,F,English,pca,Dementia care (exp 2027-03-15),39.80436,-75.27784,Y,32,N,
+C0094,William Anderson,A03,active,F,Spanish; English,"Personal care aide, HHA",Dementia care (exp 2027-03-22),39.8851,-74.96191,Y,40,N,
+C0095,Richard Young,A01,active,F,Spanish; English,P.C.A.,Hoyer lift (exp 02/03/2028),40.02044,-75.30529,Y,30,N,
+C0096,Richard Kowalski,A03,active,F,English,PCA,,40.02473,-75.16416,Y,40,N,
+C0097,Sarah Moore,A01,active,M,English,P.C.A./H.H.A.,Dementia care (exp 02/26/2027); Diabetic care (exp 2027-08-24),40.04486,-75.035,N,20,N,"Hours 06:00 to 15:00, text me first"
+C0098,Jose Martinez,A03,active,F,Spanish; English,Personal care aide/H.H.A.,Dementia care (exp 2027-03-06); Hoyer lift (exp 05/30/2027),40.02819,-74.97665,Y,40,N,
+C0099,Patricia Williams,A01,active,F,English,Personal care aide/hha,Dementia care (exp 2027-08-14); Hoyer lift (exp 2027-08-26); Diabetic care (exp 04/19/2027),40.10396,-75.11829,Y,32,N,
+C0100,Betty Flores,A01,active,F,Spanish; English,pca,Dementia care (exp 01/10/2028),40.06232,-75.16814,Y,40,N,"Available 07:00-19:15, not any day off"
+C0101,Wei Miller,A02,active,F,English,pca; Home health aide; C.N.A.,Dementia care (exp 2027-02-05); Hoyer lift (exp 2027-03-17),39.91572,-75.03047,Y,25,Y,
+C0102,Maria White,A02,active,F,Spanish; English,"Personal care aide, HHA",,39.95617,-74.93212,Y,25,Y,"Hours 06:00 to 22:00, text me first"
+C0103,Priya Williams,A03,active,F,English,"PCA, CNA",,39.96854,-75.02368,Y,40,Y,
+C0104,Daniel Thomas,A03,active,F,English,"P.C.A., Home health aide",Dementia care (exp 2027-10-20); Hoyer lift (exp 2027-01-03),39.90795,-74.90974,Y,40,Y,
+C0105,Patricia Kowalski,A02,active,F,Spanish; English,"Personal care aide, Home health aide",Dementia care (exp 05/02/2027),40.05332,-74.98913,Y,40,Y,
+C0106,Adebayo Harris,A03,active,F,Spanish; English,pca; H.H.A.; cna,Dementia care (exp 2027-12-29); Hoyer lift (exp 10/04/2027),40.0454,-75.15432,Y,40,Y,
+C0107,Richard Davis,A03,active,F,English,P.C.A./H.H.A.,Dementia care (exp 02/13/2028),39.96095,-75.19319,Y,25,N,
+C0108,Luis Miller,A01,active,F,Spanish; English,"PCA, H.H.A., CNA",,39.9413,-75.04561,Y,20,Y,
+C0109,Yesenia Miller,A03,active,F,English,P.C.A.,Dementia care (exp 2026-12-01),40.01677,-75.12341,Y,40,N,
+C0110,Lisa Williams,A02,active,F,Spanish; English,PCA; Home health aide,,40.05491,-75.10046,Y,32,N,
+C0111,Tanya Rodriguez,A02,active,F,English,PCA/Home health aide,,40.01494,-75.03756,Y,20,N,Can work 7am to 2pm. Off never
+C0112,Linda Anderson,A01,active,F,English,P.C.A.; H.H.A.,Diabetic care (exp 08/11/2027),39.9642,-75.02079,N,25,Y,
+C0113,Mary Nguyen,A03,active,F,Spanish,pca,Dementia care (exp 2027-01-10); Diabetic care (exp 01/02/2028),40.01961,-75.1222,Y,40,N,
+C0114,James Clark,A03,active,F,English,"Personal care aide, hha",Hoyer lift (exp 08/12/2027),39.85707,-75.31281,Y,25,N,
+C0115,John Smith,A03,active,F,Spanish; English,Personal care aide; Home health aide,,39.87905,-75.22617,N,40,N,
+C0116,Richard Petrenko,A03,active,F,Spanish; English,P.C.A.,Hoyer lift (exp 02/26/2027); Diabetic care (exp 09/12/2027),39.88827,-75.14172,N,40,N,
+C0117,Ebony Torres,A01,active,F,Spanish; English,"pca, CNA",,40.02084,-75.39854,Y,20,Y,"Available 06:00-22:00, not Tue"
+C0118,Elizabeth White,A03,active,F,Spanish; English,PCA; HHA,Dementia care (exp 2027-07-15),39.96197,-75.1336,N,32,N,"No Wed/Sat. Hours 07:00 to 19:00, text me first"
+C0119,Rosa Rivera,A01,active,F,English,pca,Dementia care (exp 11/20/2026); Hoyer lift (exp 2027-05-01); Diabetic care (exp 2027-08-10),40.07955,-75.05893,Y,40,Y,
+C0120,Yesenia Harris,A01,active,F,Spanish; English,pca; HHA,Dementia care (exp 2027-04-18); Hoyer lift (exp 06/17/2027); Diabetic care (exp 2027-03-07),39.80577,-75.21337,Y,20,N,
+C0121,Daniel White,A02,active,M,English,P.C.A./hha,Dementia care (exp 2027-07-25); Hoyer lift (exp 07/08/2027),39.88408,-75.30736,Y,40,N,
+C0122,James Smith,A02,active,M,English,"pca, Home health aide",Hoyer lift (exp 11/25/2026); Diabetic care (exp 2027-12-28),39.97294,-75.08051,Y,40,Y,
+C0123,Maria Scott,A02,active,M,English,PCA,,39.95341,-75.31502,N,40,N,
+C0124,Michael Allen,A03,active,F,Spanish; English,"PCA, hha",Hoyer lift (exp 2026-12-24),40.02292,-75.0454,Y,25,Y,
+C0125,Mei Walker,A03,active,F,English,pca/H.H.A.,Dementia care (exp 2027-07-11); Diabetic care (exp 2027-03-13),40.35544,-75.56562,N,40,N,
+C0126,Elizabeth Hernandez,A02,inactive,F,English,pca; hha,Dementia care (exp 2026-10-30),40.30967,-75.47063,Y,40,Y,
+C0127,Jessica Hernandez,A01,active,F,Spanish; English,P.C.A.,,40.33264,-75.52374,N,30,Y,
+C0128,Carlos King,A02,inactive,F,English,PCA,Hoyer lift (exp 2027-10-16); Diabetic care (exp 06/27/2027),40.35794,-75.43558,Y,30,N,
+C0129,Robert Wilson,A03,active,F,English,Personal care aide/HHA,Diabetic care (exp 2026-10-13),40.37046,-75.72545,Y,20,Y,
+C0130,Juan Ramirez,A01,active,F,English,"P.C.A., HHA",,40.49656,-75.47706,Y,30,Y,
+C0131,Adebayo Miller,A01,on leave,F,English,PCA/H.H.A.,Hoyer lift (exp 2026-10-21),40.47246,-75.36033,Y,20,N,
+C0132,Robert Kowalski,A03,active,M,Spanish; English,P.C.A./hha,Dementia care (exp 02/03/2028),40.54396,-75.71176,Y,32,N,
+C0133,Elizabeth Taylor,A02,active,F,English,"pca, H.H.A.",Dementia care (exp 2028-01-05); Hoyer lift (exp 2027-04-09); Diabetic care (exp 03/11/2028),40.49447,-75.38441,Y,25,N,
+C0134,Jessica Jones,A01,active,F,English,Personal care aide; Home health aide,,40.36358,-75.43868,Y,20,N,
+C0135,Guadalupe Lopez,A03,active,F,English,"PCA, H.H.A.",,40.30635,-75.64563,N,30,N,"Available 07:00-19:00, not Tue, Sun"
+C0136,Ivan Wright,A03,active,F,English,"P.C.A., CNA",Dementia care (exp 2027-04-12),40.56181,-75.6336,N,25,N,
+C0137,Keisha Thomas,A02,active,F,Spanish; English,PCA; HHA,Dementia care (exp 04/14/2027),40.44055,-75.4484,Y,32,N,
+C0138,Linda Petrenko,A03,active,F,English,pca; H.H.A.,Dementia care (exp 06/10/2027),40.48526,-75.72546,N,40,N,
+C0139,Rosa Scott,A02,active,F,English,pca; H.H.A.,Hoyer lift (exp 2028-01-10),40.55045,-75.68032,Y,20,Y,"Hours 07:00 to 16:00, text me first"
+C0140,Elizabeth Kim,A01,active,F,Spanish; English,pca; H.H.A.,Diabetic care (exp 2027-07-15),40.5236,-75.39076,Y,20,N,

@@ -1,0 +1,413 @@
+response_id,age_band,first_language,has_smartphone,preferred_way_to_log_visits,would_use_voice_agent,comment
+R0001,55+,English,Y,Text message,N,Prefiero en español
+R0002,25-34,Other,Y,App,N,Would like reminders of client notes
+R0003,35-44,Spanish,Y,App,N,My English is not good on the phone
+R0004,45-54,English,Y,Paper,Y,
+R0005,18-24,Spanish,Y,App,N,Too many notifications already
+R0006,55+,English,Y,App,N,Prefiero en español
+R0007,45-54,English,Y,App,N,I don't want calls on my day off
+R0008,18-24,English,Y,App,N,My English is not good on the phone
+R0009,55+,Other,Y,App,N,Too many notifications already
+R0010,35-44,English,Y,Text message,Y,Voice would be faster when driving
+R0011,18-24,Spanish,Y,App,N,
+R0012,45-54,Spanish,Y,App,N,
+R0013,55+,English,N,Voice call,N,Voice would be faster when driving
+R0014,45-54,English,Y,Text message,Y,Voice would be faster when driving
+R0015,55+,Spanish,N,App,Y,App is fine
+R0016,35-44,English,N,App,Y,
+R0017,45-54,Spanish,Y,App,N,App is fine
+R0018,18-24,English,Y,App,Y,
+R0019,55+,English,Y,Voice call,N,
+R0020,18-24,Spanish,Y,Text message,N,
+R0021,45-54,English,Y,App,N,App is fine
+R0022,55+,Spanish,Y,App,N,App is fine
+R0023,55+,Spanish,Y,App,N,Too many notifications already
+R0024,45-54,English,N,Paper,N,Hard to talk on phone with client in the room
+R0025,18-24,Spanish,Y,App,N,
+R0026,25-34,English,Y,App,N,Voice would be faster when driving
+R0027,18-24,English,Y,App,N,
+R0028,25-34,Spanish,Y,App,N,Prefiero en español
+R0029,25-34,Spanish,Y,Text message,N,
+R0030,18-24,Spanish,Y,App,N,I don't want calls on my day off
+R0031,45-54,Spanish,Y,App,N,
+R0032,35-44,Spanish,Y,App,N,
+R0033,18-24,English,Y,Voice call,N,Voice would be faster when driving
+R0034,18-24,English,Y,App,Y,Voice would be faster when driving
+R0035,25-34,Spanish,Y,Voice call,Y,
+R0036,45-54,English,Y,App,Y,App is fine
+R0037,55+,Spanish,Y,Text message,N,Would like reminders of client notes
+R0038,18-24,Spanish,Y,App,Y,Too many notifications already
+R0039,35-44,English,Y,Text message,N,
+R0040,35-44,English,Y,App,N,Would like reminders of client notes
+R0041,25-34,English,Y,App,Y,Would like reminders of client notes
+R0042,18-24,Spanish,Y,Text message,N,Hard to talk on phone with client in the room
+R0043,45-54,English,Y,App,Y,
+R0044,45-54,English,Y,App,N,Prefiero en español
+R0045,45-54,English,Y,App,Y,App is fine
+R0046,45-54,Spanish,Y,Voice call,N,Prefiero en español
+R0047,55+,English,Y,Text message,N,Hard to talk on phone with client in the room
+R0048,18-24,Other,Y,App,N,
+R0049,25-34,English,Y,App,Y,
+R0050,55+,English,Y,Voice call,Y,My English is not good on the phone
+R0051,45-54,English,Y,Voice call,N,I don't want calls on my day off
+R0052,45-54,English,Y,Text message,N,Too many notifications already
+R0053,55+,English,Y,App,N,My English is not good on the phone
+R0054,35-44,Spanish,Y,App,N,Voice would be faster when driving
+R0055,55+,Spanish,Y,App,N,
+R0056,55+,English,N,App,N,
+R0057,35-44,Spanish,Y,App,N,Voice would be faster when driving
+R0058,45-54,English,Y,App,N,
+R0059,18-24,English,Y,Voice call,N,
+R0060,35-44,Spanish,Y,App,N,
+R0061,55+,English,Y,Voice call,N,
+R0062,35-44,English,Y,Voice call,Y,App is fine
+R0063,55+,English,Y,Text message,Y,
+R0064,18-24,Spanish,Y,Text message,N,Too many notifications already
+R0065,18-24,English,Y,App,N,Prefiero en español
+R0066,35-44,English,Y,App,N,App is fine
+R0067,35-44,English,Y,App,N,Voice would be faster when driving
+R0068,18-24,Other,Y,Voice call,N,Too many notifications already
+R0069,45-54,English,Y,App,N,Prefiero en español
+R0070,35-44,Spanish,Y,Text message,N,I don't want calls on my day off
+R0071,55+,English,Y,App,Y,
+R0072,55+,Spanish,Y,App,Y,
+R0073,35-44,Spanish,Y,App,N,
+R0074,25-34,Spanish,Y,Paper,N,I don't want calls on my day off
+R0075,55+,English,Y,Text message,N,
+R0076,55+,English,Y,Paper,N,Prefiero en español
+R0077,18-24,Spanish,Y,App,N,
+R0078,45-54,Spanish,Y,App,N,App is fine
+R0079,18-24,Spanish,Y,App,Y,I don't want calls on my day off
+R0080,55+,English,Y,App,N,App is fine
+R0081,25-34,Other,Y,App,N,Would like reminders of client notes
+R0082,35-44,Spanish,Y,App,N,My English is not good on the phone
+R0083,55+,English,Y,App,Y,
+R0084,25-34,Other,Y,App,N,
+R0085,45-54,Spanish,Y,App,N,My English is not good on the phone
+R0086,35-44,Spanish,Y,Text message,N,App is fine
+R0087,55+,Other,Y,App,N,
+R0088,45-54,English,Y,App,Y,Would like reminders of client notes
+R0089,18-24,English,Y,App,Y,Hard to talk on phone with client in the room
+R0090,35-44,English,Y,Voice call,N,
+R0091,55+,English,Y,Text message,N,Prefiero en español
+R0092,18-24,English,Y,Text message,Y,Too many notifications already
+R0093,25-34,Spanish,N,App,N,Hard to talk on phone with client in the room
+R0094,55+,English,Y,App,N,Prefiero en español
+R0095,25-34,English,Y,Paper,N,
+R0096,55+,Other,Y,Voice call,N,Prefiero en español
+R0097,45-54,English,Y,Voice call,Y,Voice would be faster when driving
+R0098,45-54,Spanish,Y,App,N,Hard to talk on phone with client in the room
+R0099,55+,Spanish,Y,Text message,N,Voice would be faster when driving
+R0100,25-34,English,Y,Text message,N,
+R0101,55+,Spanish,Y,Voice call,N,App is fine
+R0102,45-54,English,Y,App,N,Would like reminders of client notes
+R0103,25-34,Spanish,Y,Voice call,Y,
+R0104,35-44,English,Y,Voice call,N,My English is not good on the phone
+R0105,45-54,Spanish,Y,Voice call,Y,My English is not good on the phone
+R0106,35-44,English,Y,App,N,
+R0107,45-54,English,Y,App,N,
+R0108,25-34,English,Y,Text message,N,Hard to talk on phone with client in the room
+R0109,18-24,English,Y,App,N,Hard to talk on phone with client in the room
+R0110,55+,Other,Y,Text message,N,Voice would be faster when driving
+R0111,25-34,Spanish,Y,Voice call,Y,
+R0112,25-34,Spanish,Y,App,N,
+R0113,45-54,Spanish,Y,Voice call,N,Voice would be faster when driving
+R0114,25-34,English,Y,App,N,Voice would be faster when driving
+R0115,35-44,English,Y,Text message,N,Prefiero en español
+R0116,55+,Spanish,Y,App,N,
+R0117,45-54,Other,N,App,N,Too many notifications already
+R0118,35-44,English,Y,App,N,Hard to talk on phone with client in the room
+R0119,45-54,Spanish,Y,App,N,
+R0120,25-34,Spanish,Y,App,N,
+R0121,25-34,English,Y,Text message,N,I don't want calls on my day off
+R0122,18-24,English,Y,Paper,N,App is fine
+R0123,18-24,English,Y,App,N,Too many notifications already
+R0124,55+,English,Y,App,N,App is fine
+R0125,55+,English,Y,Text message,Y,
+R0126,25-34,English,Y,Text message,Y,Prefiero en español
+R0127,35-44,Spanish,Y,Paper,Y,I don't want calls on my day off
+R0128,25-34,English,Y,App,N,My English is not good on the phone
+R0129,25-34,English,Y,App,N,My English is not good on the phone
+R0130,45-54,English,Y,App,N,Prefiero en español
+R0131,25-34,English,N,App,N,Prefiero en español
+R0132,55+,English,Y,App,N,Prefiero en español
+R0133,55+,English,Y,Voice call,Y,
+R0134,55+,English,Y,Voice call,Y,I don't want calls on my day off
+R0135,18-24,English,N,App,Y,Prefiero en español
+R0136,45-54,Spanish,Y,Text message,N,Hard to talk on phone with client in the room
+R0137,55+,Other,Y,Text message,N,My English is not good on the phone
+R0138,35-44,Spanish,Y,App,Y,
+R0139,18-24,Spanish,Y,App,Y,Hard to talk on phone with client in the room
+R0140,35-44,English,Y,App,Y,My English is not good on the phone
+R0141,45-54,English,Y,Voice call,N,Voice would be faster when driving
+R0142,25-34,Spanish,Y,App,N,Prefiero en español
+R0143,18-24,English,Y,App,N,
+R0144,25-34,English,Y,Voice call,N,
+R0145,45-54,English,Y,Text message,N,Would like reminders of client notes
+R0146,55+,English,Y,App,N,
+R0147,25-34,Spanish,Y,App,N,My English is not good on the phone
+R0148,35-44,English,Y,Text message,N,My English is not good on the phone
+R0149,25-34,English,Y,App,N,Too many notifications already
+R0150,25-34,English,Y,Voice call,Y,Prefiero en español
+R0151,25-34,English,Y,Voice call,N,I don't want calls on my day off
+R0152,35-44,English,Y,App,N,
+R0153,55+,Spanish,Y,Paper,N,Voice would be faster when driving
+R0154,45-54,English,N,App,N,
+R0155,18-24,Spanish,Y,Voice call,N,Voice would be faster when driving
+R0156,55+,English,Y,App,N,Voice would be faster when driving
+R0157,18-24,English,Y,App,N,
+R0158,55+,English,Y,Text message,N,Prefiero en español
+R0159,55+,English,Y,Text message,N,Voice would be faster when driving
+R0160,45-54,English,Y,App,N,Would like reminders of client notes
+R0161,18-24,English,Y,Voice call,N,
+R0162,18-24,Spanish,Y,App,N,Too many notifications already
+R0163,45-54,English,Y,App,N,
+R0164,25-34,Other,N,App,N,
+R0165,25-34,English,Y,App,N,Prefiero en español
+R0166,55+,Spanish,N,App,N,Hard to talk on phone with client in the room
+R0167,35-44,English,Y,App,N,My English is not good on the phone
+R0168,45-54,Spanish,Y,App,N,
+R0169,25-34,Spanish,Y,App,Y,
+R0170,25-34,Spanish,Y,App,N,Prefiero en español
+R0171,18-24,Spanish,Y,Text message,N,Too many notifications already
+R0172,18-24,English,Y,App,N,
+R0173,45-54,English,Y,Voice call,Y,Too many notifications already
+R0174,55+,English,Y,App,N,Hard to talk on phone with client in the room
+R0175,55+,English,Y,App,N,My English is not good on the phone
+R0176,35-44,English,Y,App,N,My English is not good on the phone
+R0177,25-34,Spanish,Y,App,N,
+R0178,35-44,Spanish,Y,App,N,Too many notifications already
+R0179,55+,English,Y,Text message,Y,Hard to talk on phone with client in the room
+R0180,55+,English,Y,Paper,N,
+R0181,25-34,Spanish,Y,App,N,I don't want calls on my day off
+R0182,45-54,Spanish,Y,App,N,Hard to talk on phone with client in the room
+R0183,25-34,English,Y,Text message,N,Voice would be faster when driving
+R0184,25-34,Other,Y,Text message,N,My English is not good on the phone
+R0185,35-44,English,Y,App,N,My English is not good on the phone
+R0186,55+,English,Y,Text message,Y,
+R0187,55+,English,Y,Paper,N,Voice would be faster when driving
+R0188,45-54,Other,Y,App,N,Too many notifications already
+R0189,35-44,English,N,Paper,N,My English is not good on the phone
+R0190,35-44,English,Y,App,Y,App is fine
+R0191,25-34,English,Y,App,N,
+R0192,45-54,Spanish,Y,Text message,N,
+R0193,55+,English,Y,App,N,Too many notifications already
+R0194,45-54,English,Y,Text message,N,Hard to talk on phone with client in the room
+R0195,55+,English,Y,App,N,My English is not good on the phone
+R0196,25-34,English,Y,App,N,I don't want calls on my day off
+R0197,55+,English,Y,App,Y,Prefiero en español
+R0198,18-24,Spanish,Y,Voice call,N,App is fine
+R0199,55+,English,Y,App,N,Hard to talk on phone with client in the room
+R0200,18-24,Spanish,Y,App,N,I don't want calls on my day off
+R0201,45-54,Other,Y,App,N,Hard to talk on phone with client in the room
+R0202,25-34,English,Y,Voice call,Y,
+R0203,35-44,Spanish,Y,Voice call,N,
+R0204,18-24,Spanish,Y,App,N,
+R0205,18-24,Other,Y,Voice call,N,
+R0206,25-34,English,Y,App,N,Too many notifications already
+R0207,35-44,Other,Y,App,N,Too many notifications already
+R0208,35-44,English,Y,App,N,Voice would be faster when driving
+R0209,55+,English,Y,App,N,
+R0210,55+,English,Y,Paper,N,I don't want calls on my day off
+R0211,25-34,Spanish,Y,App,N,
+R0212,45-54,English,Y,Voice call,N,Voice would be faster when driving
+R0213,25-34,English,Y,App,N,I don't want calls on my day off
+R0214,45-54,Spanish,Y,App,N,Prefiero en español
+R0215,25-34,Spanish,Y,App,N,
+R0216,18-24,English,Y,Voice call,Y,
+R0217,45-54,Spanish,Y,App,N,Hard to talk on phone with client in the room
+R0218,45-54,Spanish,Y,App,N,I don't want calls on my day off
+R0219,55+,Spanish,Y,Voice call,Y,
+R0220,18-24,Spanish,Y,Text message,N,
+R0221,45-54,Spanish,Y,App,Y,App is fine
+R0222,35-44,Spanish,Y,Text message,N,App is fine
+R0223,35-44,English,Y,Voice call,N,
+R0224,35-44,English,Y,Text message,N,
+R0225,25-34,English,Y,Text message,N,
+R0226,18-24,Spanish,Y,App,N,I don't want calls on my day off
+R0227,45-54,Spanish,Y,Text message,N,My English is not good on the phone
+R0228,35-44,English,Y,App,Y,
+R0229,18-24,English,Y,App,N,Voice would be faster when driving
+R0230,55+,Spanish,Y,App,N,Prefiero en español
+R0231,25-34,Spanish,Y,App,Y,My English is not good on the phone
+R0232,55+,English,Y,App,N,Prefiero en español
+R0233,45-54,English,Y,Voice call,N,Prefiero en español
+R0234,35-44,English,Y,Paper,N,Hard to talk on phone with client in the room
+R0235,18-24,Spanish,N,App,N,App is fine
+R0236,18-24,English,N,App,N,Too many notifications already
+R0237,55+,English,Y,Voice call,N,My English is not good on the phone
+R0238,25-34,English,Y,App,Y,I don't want calls on my day off
+R0239,35-44,Spanish,N,App,N,Would like reminders of client notes
+R0240,25-34,Spanish,Y,Voice call,N,
+R0241,55+,Spanish,Y,Voice call,N,Prefiero en español
+R0242,55+,English,Y,Text message,N,I don't want calls on my day off
+R0243,55+,English,Y,App,N,
+R0244,55+,Spanish,Y,App,Y,Hard to talk on phone with client in the room
+R0245,25-34,English,Y,App,N,
+R0246,35-44,Other,Y,Voice call,Y,
+R0247,45-54,English,Y,Voice call,Y,Hard to talk on phone with client in the room
+R0248,55+,English,Y,Text message,N,Too many notifications already
+R0249,55+,English,Y,App,N,
+R0250,35-44,Spanish,Y,Voice call,N,I don't want calls on my day off
+R0251,18-24,English,Y,Voice call,N,
+R0252,25-34,English,Y,App,N,
+R0253,35-44,Spanish,Y,App,Y,I don't want calls on my day off
+R0254,25-34,English,Y,Voice call,Y,
+R0255,25-34,English,Y,Text message,N,
+R0256,25-34,Spanish,Y,Voice call,N,
+R0257,45-54,English,Y,App,N,Voice would be faster when driving
+R0258,25-34,Spanish,Y,App,N,Voice would be faster when driving
+R0259,35-44,Other,Y,App,N,App is fine
+R0260,55+,Spanish,Y,Text message,N,I don't want calls on my day off
+R0261,25-34,English,Y,Paper,Y,Hard to talk on phone with client in the room
+R0262,45-54,English,Y,App,N,Hard to talk on phone with client in the room
+R0263,45-54,Spanish,Y,Text message,N,Prefiero en español
+R0264,55+,Spanish,Y,Paper,N,App is fine
+R0265,18-24,English,N,App,N,Voice would be faster when driving
+R0266,35-44,English,Y,App,N,My English is not good on the phone
+R0267,35-44,English,Y,Text message,N,
+R0268,18-24,English,Y,App,N,Would like reminders of client notes
+R0269,35-44,English,Y,App,N,
+R0270,45-54,English,Y,Paper,N,
+R0271,45-54,English,Y,Text message,N,
+R0272,35-44,English,Y,Text message,N,Hard to talk on phone with client in the room
+R0273,25-34,English,Y,App,N,
+R0274,18-24,English,Y,App,N,
+R0275,18-24,Spanish,Y,Voice call,Y,Too many notifications already
+R0276,25-34,English,Y,Voice call,N,Would like reminders of client notes
+R0277,35-44,English,N,Voice call,Y,Too many notifications already
+R0278,25-34,English,Y,Paper,N,
+R0279,35-44,English,Y,App,N,
+R0280,35-44,Spanish,Y,App,Y,I don't want calls on my day off
+R0281,45-54,English,Y,App,Y,
+R0282,35-44,Spanish,Y,Text message,N,Prefiero en español
+R0283,18-24,English,Y,Voice call,Y,
+R0284,18-24,English,N,App,N,
+R0285,55+,English,Y,App,N,Would like reminders of client notes
+R0286,25-34,Spanish,Y,App,Y,
+R0287,35-44,Spanish,N,App,N,Voice would be faster when driving
+R0288,25-34,English,N,Voice call,Y,
+R0289,35-44,English,Y,Voice call,Y,Too many notifications already
+R0290,18-24,Spanish,Y,App,Y,
+R0291,25-34,English,N,App,N,Would like reminders of client notes
+R0292,45-54,English,Y,Voice call,N,Would like reminders of client notes
+R0293,55+,English,Y,Voice call,N,
+R0294,25-34,Spanish,Y,App,N,My English is not good on the phone
+R0295,35-44,English,Y,App,Y,App is fine
+R0296,18-24,English,Y,Paper,N,
+R0297,25-34,English,Y,App,N,Hard to talk on phone with client in the room
+R0298,55+,English,Y,Voice call,Y,
+R0299,25-34,Spanish,Y,Text message,N,Would like reminders of client notes
+R0300,35-44,Spanish,Y,Text message,N,Prefiero en español
+R0301,35-44,English,Y,Voice call,N,
+R0302,55+,English,Y,Text message,N,
+R0303,45-54,English,Y,App,N,
+R0304,55+,English,Y,Voice call,N,I don't want calls on my day off
+R0305,18-24,English,Y,App,N,
+R0306,45-54,English,Y,App,N,Prefiero en español
+R0307,35-44,English,Y,Voice call,N,App is fine
+R0308,25-34,Spanish,Y,Voice call,N,Hard to talk on phone with client in the room
+R0309,45-54,Other,Y,Voice call,N,App is fine
+R0310,55+,Spanish,Y,App,N,My English is not good on the phone
+R0311,25-34,English,Y,App,N,
+R0312,45-54,English,Y,Text message,N,
+R0313,45-54,Spanish,Y,Voice call,N,Too many notifications already
+R0314,18-24,English,Y,App,N,Would like reminders of client notes
+R0315,25-34,English,N,Voice call,Y,Hard to talk on phone with client in the room
+R0316,35-44,English,Y,App,N,
+R0317,45-54,Spanish,Y,App,N,My English is not good on the phone
+R0318,45-54,English,Y,App,N,
+R0319,55+,English,N,App,N,I don't want calls on my day off
+R0320,18-24,English,Y,App,N,Would like reminders of client notes
+R0321,55+,English,Y,App,N,Would like reminders of client notes
+R0322,25-34,English,Y,App,Y,Too many notifications already
+R0323,25-34,Spanish,Y,Text message,Y,App is fine
+R0324,55+,English,Y,App,N,My English is not good on the phone
+R0325,35-44,English,Y,App,N,Too many notifications already
+R0326,45-54,Spanish,Y,App,N,Prefiero en español
+R0327,45-54,English,Y,Paper,N,Would like reminders of client notes
+R0328,18-24,English,Y,Text message,N,
+R0329,55+,English,N,App,Y,Would like reminders of client notes
+R0330,55+,English,Y,App,Y,Voice would be faster when driving
+R0331,35-44,Spanish,Y,App,N,Voice would be faster when driving
+R0332,25-34,English,Y,App,Y,
+R0333,35-44,English,Y,App,N,Hard to talk on phone with client in the room
+R0334,35-44,English,Y,App,N,Prefiero en español
+R0335,25-34,Spanish,Y,App,N,Too many notifications already
+R0336,18-24,English,Y,App,N,App is fine
+R0337,25-34,Spanish,Y,App,N,Voice would be faster when driving
+R0338,45-54,English,Y,Voice call,N,App is fine
+R0339,35-44,English,Y,App,N,Voice would be faster when driving
+R0340,25-34,English,Y,App,N,
+R0341,25-34,Other,Y,App,N,
+R0342,35-44,English,Y,App,N,
+R0343,18-24,English,Y,Text message,N,Would like reminders of client notes
+R0344,55+,Spanish,N,App,N,
+R0345,18-24,Spanish,Y,App,N,Voice would be faster when driving
+R0346,45-54,Spanish,N,App,Y,App is fine
+R0347,55+,English,Y,App,N,
+R0348,18-24,Spanish,Y,App,N,My English is not good on the phone
+R0349,55+,English,N,Text message,N,My English is not good on the phone
+R0350,25-34,English,Y,App,Y,Prefiero en español
+R0351,35-44,English,Y,Text message,N,Prefiero en español
+R0352,25-34,English,Y,App,Y,Would like reminders of client notes
+R0353,55+,English,Y,Voice call,Y,
+R0354,55+,English,Y,App,Y,Hard to talk on phone with client in the room
+R0355,45-54,Spanish,Y,Voice call,N,App is fine
+R0356,25-34,English,N,App,N,Prefiero en español
+R0357,18-24,English,Y,App,N,My English is not good on the phone
+R0358,55+,English,Y,App,N,Hard to talk on phone with client in the room
+R0359,35-44,English,Y,App,Y,My English is not good on the phone
+R0360,45-54,English,Y,Voice call,N,App is fine
+R0361,18-24,English,N,Text message,N,
+R0362,25-34,Spanish,Y,Voice call,N,Would like reminders of client notes
+R0363,55+,Spanish,Y,App,N,
+R0364,45-54,Spanish,Y,Text message,N,Too many notifications already
+R0365,25-34,Other,Y,App,N,Would like reminders of client notes
+R0366,18-24,Spanish,Y,App,N,
+R0367,55+,English,Y,App,N,Hard to talk on phone with client in the room
+R0368,55+,Other,Y,App,N,Too many notifications already
+R0369,45-54,English,Y,Text message,N,
+R0370,18-24,English,Y,App,N,
+R0371,25-34,English,Y,App,Y,
+R0372,55+,Spanish,Y,Voice call,N,I don't want calls on my day off
+R0373,55+,Spanish,Y,App,N,My English is not good on the phone
+R0374,45-54,Other,Y,Text message,N,Would like reminders of client notes
+R0375,45-54,English,Y,App,N,Prefiero en español
+R0376,25-34,Spanish,Y,App,Y,
+R0377,18-24,English,Y,App,N,
+R0378,45-54,Spanish,Y,Voice call,Y,My English is not good on the phone
+R0379,18-24,English,Y,Text message,Y,App is fine
+R0380,18-24,English,N,Voice call,N,My English is not good on the phone
+R0381,35-44,Spanish,Y,App,N,My English is not good on the phone
+R0382,25-34,Spanish,Y,Text message,Y,Voice would be faster when driving
+R0383,18-24,Spanish,Y,Voice call,N,
+R0384,25-34,English,N,App,N,
+R0385,35-44,Spanish,Y,App,N,Would like reminders of client notes
+R0386,45-54,English,Y,Voice call,Y,My English is not good on the phone
+R0387,35-44,English,Y,Text message,Y,I don't want calls on my day off
+R0388,35-44,Spanish,Y,App,N,Hard to talk on phone with client in the room
+R0389,18-24,Spanish,Y,Text message,N,Too many notifications already
+R0390,55+,English,N,Voice call,N,
+R0391,55+,English,Y,Text message,N,Would like reminders of client notes
+R0392,35-44,English,Y,App,N,My English is not good on the phone
+R0393,35-44,Spanish,Y,Text message,Y,I don't want calls on my day off
+R0394,18-24,English,Y,App,Y,
+R0395,45-54,Spanish,Y,Voice call,Y,I don't want calls on my day off
+R0396,35-44,English,Y,App,N,App is fine
+R0397,35-44,English,Y,Text message,Y,App is fine
+R0398,45-54,English,N,Text message,N,Hard to talk on phone with client in the room
+R0399,45-54,English,Y,Text message,Y,
+R0400,25-34,Spanish,Y,App,Y,Would like reminders of client notes
+R0401,18-24,English,Y,Voice call,Y,App is fine
+R0402,18-24,Spanish,Y,App,N,Prefiero en español
+R0403,55+,English,Y,App,N,Would like reminders of client notes
+R0404,25-34,English,Y,Text message,N,My English is not good on the phone
+R0405,45-54,English,Y,App,Y,
+R0406,55+,English,Y,Voice call,Y,Too many notifications already
+R0407,55+,English,Y,App,N,
+R0408,25-34,English,Y,Paper,N,Too many notifications already
+R0409,18-24,English,Y,App,N,I don't want calls on my day off
+R0410,18-24,Spanish,Y,App,Y,
+R0411,18-24,English,Y,App,N,Hard to talk on phone with client in the room
+R0412,25-34,English,Y,App,N,App is fine

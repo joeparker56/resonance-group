@@ -1,0 +1,71 @@
+patient_id,agency_id,date_of_birth,language,authorized_hours_per_week,known_conditions
+P00042,A03,1938-05-25,English,20,Hypertension
+P00063,A02,1930-11-04,English,25,Parkinson's
+P00020,A03,1944-06-21,English,30,Depression; COPD
+P00045,A03,1954-09-07,English,12,Stroke history; Diabetes; Dementia
+P00057,A03,1951-08-06,Spanish,20,Diabetes; Stroke history; Parkinson's
+P00172,A02,1962-12-28,English,30,Parkinson's; Depression
+P00011,A03,1947-01-05,Spanish,25,Depression; Parkinson's
+P00194,A02,1941-04-09,Spanish,20,Parkinson's; Diabetes; Stroke history
+P00117,A03,1935-10-27,Spanish,35,Stroke history; Hypertension; Diabetes
+P00135,A02,1938-07-20,Spanish,10,Diabetes
+P00023,A01,1957-06-22,English,35,Diabetes; Hypertension; Parkinson's
+P00178,A01,1954-03-06,Spanish,10,Parkinson's
+P00026,A02,1953-02-01,English,12,Heart failure
+P00105,A02,1930-11-05,English,15,Diabetes; Heart failure
+P00122,A01,1942-01-21,English,30,Hypertension
+P00096,A01,1936-03-16,English,25,Parkinson's; Heart failure
+P00054,A03,1960-05-13,Spanish,20,Arthritis; Depression
+P00100,A01,1947-01-20,English,30,Depression; Hypertension; Stroke history
+P00027,A03,1957-05-18,English,15,Stroke history; Parkinson's; Dementia
+P00053,A01,1934-12-23,Spanish,20,Stroke history
+P00091,A02,1957-07-23,English,10,Stroke history; Dementia; Parkinson's
+P00171,A02,1946-02-22,English,25,Diabetes
+P00174,A01,1940-09-22,Spanish,25,Arthritis; Parkinson's; Heart failure
+P00099,A01,1934-06-15,English,10,Dementia; Stroke history; COPD
+P00001,A01,1950-09-19,English,35,Diabetes
+P00110,A03,1956-09-06,English,20,Parkinson's; Stroke history
+P00047,A03,1942-02-26,English,20,COPD; Diabetes
+P00028,A02,1957-02-21,English,30,Diabetes
+P00037,A03,1959-04-23,English,35,Hypertension; COPD
+P00138,A02,1941-10-04,English,25,Hypertension
+P00056,A01,1931-09-21,English,10,Arthritis
+P00064,A02,1962-11-12,English,10,COPD; Arthritis
+P00046,A01,1934-12-24,English,10,COPD; Heart failure
+P00155,A01,1942-12-07,English,10,COPD
+P00059,A03,1950-01-17,English,12,Heart failure; Diabetes; Dementia
+P00150,A03,1935-03-09,English,20,COPD
+P00085,A02,1962-06-02,English,30,Depression; Heart failure
+P00198,A01,1949-11-11,Ukrainian,20,Arthritis; COPD; Parkinson's
+P00041,A02,1952-02-02,English,20,Hypertension; Stroke history
+P00124,A02,1961-02-20,English,25,Stroke history; Parkinson's
+P00134,A03,1940-03-04,Ukrainian,10,Stroke history
+P00145,A03,1930-02-13,English,35,Diabetes; Stroke history; Parkinson's
+P00109,A02,1943-10-18,English,25,Diabetes; Parkinson's; Dementia
+P00021,A03,1957-10-10,Spanish,30,Dementia; Heart failure
+P00118,A03,1947-05-02,English,12,COPD; Hypertension; Diabetes
+P00065,A01,1948-09-23,English,20,Stroke history; Depression; Parkinson's
+P00097,A02,1962-08-13,Spanish,10,Parkinson's
+P00188,A03,1945-06-20,Spanish,35,Diabetes; Depression
+P00104,A02,1934-10-20,Spanish,10,Dementia; Stroke history
+P00108,A01,1936-04-27,English,35,Heart failure
+P00040,A03,1931-02-25,Spanish,25,Arthritis; Diabetes
+P00159,A01,1954-07-20,Spanish,10,Stroke history
+P00101,A03,1945-09-28,Spanish,30,COPD; Depression
+P00079,A02,1948-04-14,English,35,Parkinson's; COPD; Diabetes
+P00022,A03,1935-05-08,English,20,Stroke history; Arthritis; Dementia
+P00052,A02,1935-07-15,English,30,Dementia; COPD
+P00179,A03,1938-07-21,Spanish,20,Stroke history; Hypertension
+P00073,A01,1952-01-13,English,20,Depression; Hypertension
+P00121,A03,1936-12-08,Spanish,20,Hypertension; Dementia
+P00123,A02,1935-09-01,English,25,Dementia; Heart failure
+P00048,A01,1933-08-15,Ukrainian,10,COPD; Dementia
+P00090,A01,1936-03-26,English,10,Diabetes; Heart failure; COPD
+P00176,A01,1931-03-20,English,20,COPD; Parkinson's
+P00129,A01,1934-04-06,English,12,Heart failure; Parkinson's; Arthritis
+P00173,A02,1939-12-04,English,15,Dementia
+P00157,A02,1934-03-15,Spanish,35,Arthritis; COPD
+P00025,A03,1931-04-22,English,20,Depression
+P00169,A03,1931-05-17,English,12,Parkinson's; Dementia; Depression
+P00141,A03,1936-06-15,English,12,Parkinson's; Depression
+P00030,A03,1938-04-06,Mandarin,15,Arthritis; Diabetes; Stroke history

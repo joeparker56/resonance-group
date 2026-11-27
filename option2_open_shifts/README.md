@@ -108,3 +108,48 @@ Eligible-without-approval caregivers rank above those needing overtime approval.
 - Should one caregiver be offered two simultaneous open shifts? The sketch checks each shift independently; a later assignment step would need to resolve conflicts.
 - Is "weekly hours" the calendar week (Mon-Sun) from `schedule_week.csv`?
 - How to treat `on leave` caregivers whose leave may end before the shift (currently excluded).
+
+---
+
+## Output schema: `ranked_candidates.csv`
+
+One row per `(shift, candidate)` for every caregiver who is `eligible`, `eligible_needs_approval` or `needs_review` for that shift. Excluded caregivers stay in `eligibility.csv`, not here. Shifts with no candidates get a single placeholder row (`caregiver_id` empty, `status = NO_COVER`) so every open shift appears in the file.
+
+Sorted by `shift_id`, then `rank`. Rank is 1..n within each shift, with no ties (`caregiver_id` is the final tie-break).
+
+| Column | Type | Description |
+|---|---|---|
+| `shift_id` | string | From `open_shifts.csv`. |
+| `rank` | int | 1 = first to contact. Dense, unique within a shift. Empty for `NO_COVER`. |
+| `caregiver_id` | string | From `caregivers.csv`. Empty for `NO_COVER`. |
+| `status` | enum | `eligible`, `eligible_needs_approval`, `needs_review`, `NO_COVER`. |
+| `requires_coordinator_approval` | Y/N | `Y` when the shift pushes the caregiver over `max_weekly_hours` (overtime caregivers only). |
+| `review_reason` | string | Why a human must check, e.g. `AVAILABILITY_NOTES_ONLY`. Empty unless `status = needs_review`. |
+| `prior_visits_patient` | int | Visits to this patient in the last 12 months (ranking key 1). 0 if no history. |
+| `acceptance_rate_90d` | float 0-1 | `offers_accepted_90d / shift_offers_90d`, 4 decimals (key 2). |
+| `no_shows_90d` | int | From `caregiver_history.csv` (key 3). |
+| `median_response_minutes` | int | From `caregiver_history.csv` (key 4). |
+| `distance_km` | float | Home to patient, haversine, 2 decimals (key 5). |
+| `weekly_hours_before` | float | Hours already scheduled that week. |
+| `weekly_hours_after` | float | `weekly_hours_before` plus this shift. |
+| `max_weekly_hours` | int | From `caregivers.csv`. |
+| `rank_basis` | string | Fixed-format trace of the sort tuple, e.g. `A0|P39|R0.7931|N0|M5|D3.42|C0082`, so a rank can be reproduced or disputed. |
+
+### Notes
+- Status order comes before the ranking keys: `eligible` first, then `eligible_needs_approval`, then `needs_review`. Ranking keys 1-6 (from the Ranking section above) are applied within each status group.
+- Key columns are repeated in the file so a coordinator can see why one caregiver outranks another without joining other files.
+- `rank_basis` prefixes: `A` approval flag (0/1), `P` prior visits, `R` acceptance rate, `N` no-shows, `M` response minutes, `D` distance, `C` caregiver id. Ranking sorts `A` ascending, `P` descending, `R` descending, then `N`, `M`, `D`, `C` ascending.
+- Same caregiver may appear under several shifts. The file does not resolve conflicts between shifts; that is a later assignment step.
+
+### Example
+
+```csv
+shift_id,rank,caregiver_id,status,requires_coordinator_approval,review_reason,prior_visits_patient,acceptance_rate_90d,no_shows_90d,median_response_minutes,distance_km,weekly_hours_before,weekly_hours_after,max_weekly_hours,rank_basis
+S00106,1,C0082,eligible,N,,39,0.7931,0,5,3.42,22.5,26.0,30,A0|P39|R0.7931|N0|M5|D3.42|C0082
+S00106,2,C0020,eligible,N,,5,0.8500,1,15,6.10,18.0,21.5,40,A0|P5|R0.8500|N1|M15|D6.10|C0020
+S00106,3,C0044,eligible_needs_approval,Y,,0,0.9100,0,5,8.75,38.0,41.5,40,A1|P0|R0.9100|N0|M5|D8.75|C0044
+S00106,4,C0101,needs_review,N,AVAILABILITY_NOTES_ONLY,0,0.6000,2,35,11.20,12.0,15.5,30,A0|P0|R0.6000|N2|M35|D11.20|C0101
+S00511,,,NO_COVER,,,,,,,,,,,
+```
+
+The example values are illustrative, not computed from the data.

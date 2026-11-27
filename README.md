@@ -1,3 +1,9 @@
+---
+noteId: "9d73bb10ea4011f1a37fd138a5d3b18f"
+tags: []
+
+---
+
 # Exchange4Health group case: synthetic data
 
 All data here is made up. It covers three agencies (A01, A02, A03) in one fictional US city and a rural county about 65 km away. Use the folder for the option your group chooses. Data in different folders isn't linked, so don't join across them.

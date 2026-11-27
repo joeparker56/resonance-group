@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shift Coverage | Resonance</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="bar"><div class="frame brand"><span class="mark" aria-hidden="true">R</span> Resonance <span class="demo">Coordinator demo</span></div></header>
+  <main class="frame">
+    <h1>Shift coverage</h1>
+    <p class="intro">Find a caregiver and track confirmation from both sides.</p>
+    <section class="panel search">
+      <h2>Find caregivers</h2>
+      <form id="search">
+        <label>Patient ID<input name="patient_id" list="patients" placeholder="e.g. P00001" required><datalist id="patients"></datalist></label>
+        <label>Date<input name="date" type="date" required></label>
+        <label>Start<input name="start" type="time" required></label>
+        <label>End<input name="end" type="time" required></label>
+        <button class="primary">Find candidates</button>
+      </form>
+      <p id="error" role="alert" hidden></p>
+    </section>
+    <div class="workspace">
+      <aside class="panel queue">
+        <h2>Open shifts <span id="count" class="count"></span></h2>
+        <label class="sr-only" for="filter">Filter open shifts</label>
+        <select id="filter"><option value="all">All open shifts</option><option value="eligible">Has eligible candidates</option><option value="review">Requires approval or review</option><option value="empty">No cover</option></select>
+        <div id="shifts"></div>
+      </aside>
+      <section id="results" class="panel results" aria-label="Shift details" aria-busy="true">Loading shift data…</section>
+    </div>
+  </main>
+</body>
+</html>

@@ -153,3 +153,16 @@ S00511,,,NO_COVER,,,,,,,,,,,
 ```
 
 The example values are illustrative, not computed from the data.
+
+---
+
+## Implementation: `rule_engine.py`
+
+Run `python rule_engine.py [data_dir] [out_dir]` (standard library only). It writes `ranked_candidates.csv` and `eligibility.csv` and prints a per-rule exclusion funnel. Two runs produce byte-identical files.
+
+Assumptions made where the policy is silent:
+- A PCA visit accepts any aide skill (PCA, HHA or CNA); an HHA visit needs HHA or CNA.
+- Free-text `availability_notes` are parsed with fixed regexes (time window plus off days). "text me first" is ignored. Notes that can't be parsed become `needs_review` with `review_reason = AVAILABILITY_UNPARSEABLE` (none do on this dataset, so `AVAILABILITY_NOTES_ONLY` in the example above is not produced).
+- The caregiver who called out is removed from their own visit when computing hours, overlaps and travel.
+- Travel is checked against every other visit that day, using straight-line distance.
+- Acceptance rate and distance are rounded (4 and 2 decimals) before sorting, so `rank_basis` reproduces the rank exactly. `rank_basis` ends with the caregiver ID itself (e.g. `|C0082`).

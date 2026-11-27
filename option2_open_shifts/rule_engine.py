@@ -342,6 +342,7 @@ RANKED_COLS = [
     "review_reason", "prior_visits_patient", "acceptance_rate_90d", "no_shows_90d",
     "median_response_minutes", "distance_km", "weekly_hours_before",
     "weekly_hours_after", "max_weekly_hours", "rank_basis",
+    "violation_codes", "detail", "action_needed",  # only filled for best_fit_fallback rows
 ]
 ELIG_COLS = ["shift_id", "caregiver_id", "status", "reason_code", "review_reason"]
 
@@ -359,6 +360,8 @@ def main():
     out_dir = Path(sys.argv[2]) if len(sys.argv) > 2 else here
     ctx = Context(data_dir)
     elig, ranked, funnel, no_cover = build(ctx)
+    import best_fit  # local import: best_fit imports this module
+    ranked = best_fit.merge_fallback(ctx, ranked)
     write_csv(out_dir / "ranked_candidates.csv", RANKED_COLS, ranked)
     write_csv(out_dir / "eligibility.csv", ELIG_COLS, elig)
 
@@ -369,7 +372,10 @@ def main():
     print("Exclusions by first failing rule:")
     for code in RULE_ORDER:
         print(f"  {code:20s}{funnel[code]:6d}")
-    print(f"Shifts with no cover: {len(no_cover)} {no_cover}")
+    print(f"Shifts with no eligible cover: {len(no_cover)} {no_cover}")
+    fb = {r["shift_id"] for r in ranked if r["status"] == "best_fit_fallback"}
+    print(f"  best-fit fallback rows added for {len(fb)}; "
+          f"still NO_COVER: {sorted(set(no_cover) - fb)}")
 
 
 if __name__ == "__main__":

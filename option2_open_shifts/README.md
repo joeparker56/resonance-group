@@ -166,3 +166,22 @@ Assumptions made where the policy is silent:
 - The caregiver who called out is removed from their own visit when computing hours, overlaps and travel.
 - Travel is checked against every other visit that day, using straight-line distance.
 - Acceptance rate and distance are rounded (4 and 2 decimals) before sorting, so `rank_basis` reproduces the rank exactly. `rank_basis` ends with the caregiver ID itself (e.g. `|C0082`).
+
+---
+
+## Fallback: `best_fit.py` (merged into `ranked_candidates.csv`)
+
+`rule_engine.py` calls `best_fit.py` for every shift with no eligible caregiver and writes the top 5 near misses into `ranked_candidates.csv` with `status = best_fit_fallback` (rank 1 = best). `requires_coordinator_approval` is always `Y` for them. Three extra columns, empty for normal rows: `violation_codes`, `detail`, `action_needed`. A shift with no near miss at all would keep a `NO_COVER` row (none currently).
+
+Importance order, most to least important. Ranking is lexicographic: missing only a lower tier always beats missing a higher one.
+1. Same agency and active (absolute; also not the caller-out and not blocked by the patient).
+2. Skill: HHA visit needs HHA or CNA.
+3. Certifications: missing ranks worse than expired; fewer days expired is better.
+4. Gender (only if the patient requires one).
+5. Language.
+6. Travel and schedule: distance over 25 km, travel time, availability, double-booking (shortfall in minutes).
+7. Scheduled hours: overtime for caregivers who don't accept it; smaller overage is better. Overage by overtime-OK caregivers is shown in `detail` but not penalised.
+
+Ties within the same pattern break on magnitude, then prior visits, acceptance rate, no-shows, response time, distance, `caregiver_id`. `rank_basis` for these rows is `F<7 flags in importance order>|X missing certs|E days expired|L logistics minutes|O overtime hours|P|R|N|M|D|id`.
+
+Assumptions: I put availability and double-booking in the travel tier, and kept patient blocks absolute. Caregivers in fallback rows are not eligible; `action_needed` says what must be resolved.
